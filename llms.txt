@@ -29,5 +29,5 @@ Important pages:
 - /herbarium.html
 - /people.html
 - /publications.html
-- /join.html
+- /contact.html
 - /resources.html
